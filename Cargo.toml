@@ -1,0 +1,27 @@
+[package]
+name         = "edge-application-base-api"
+version      = "0.1.0"
+edition      = "2021"
+license      = "MIT OR Apache-2.0"
+rust-version = "1.95"
+authors      = ["SWE Engineering Labs"]
+repository   = "https://github.com/sweengineeringlabs/edge-application-base-api"
+description  = "edge-application-base — api/ layer only (Request/Response marker-trait contract). Phase 1 of the api/core split, see edge-application issue #144."
+keywords     = ["domain", "base", "sea", "swe", "port"]
+categories   = ["development-tools"]
+
+[package.metadata.arch]
+application_type = "lib"
+service_type     = "base-api"
+
+[lib]
+path = "main/src/lib.rs"
+
+[dependencies]
+
+[lints.rust]
+unsafe_code = "deny"
+
+[lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
